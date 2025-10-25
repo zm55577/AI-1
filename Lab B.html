@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <link rel="stylesheet" href="style.css" />
+    <title>Lista zadań</title>
+</head>
+<body>
+<header>
+    <h1>Lista rzeczy do zrobienia</h1>
+    <div class="search-bar">
+        <input type="text" id="search" placeholder="Szukaj zadania...">
+    </div>
+</header>
+
+<main>
+    <ul id="task-list"></ul>
+</main>
+
+<footer>
+    <div class="add-task">
+        <input type="text" id="new-task" placeholder="Do zrobienia...">
+        <input type="datetime-local" id="deadline">
+        <button id="add-btn">Dodaj</button>
+    </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
